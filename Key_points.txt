@@ -1,0 +1,5 @@
+# a.zfill(len(a)) is used to fill the string with length of other string.
+# .lstrip('variable to strips ') is used to remove all the extra thing from left side and same for right.
+# Keep in mind while coding about the type of variable we have taken and using during comparision.
+# For the not same length addition or subtraction reverse the string and do all task and reserve it again.
+# isalpha() to check is char or not.
