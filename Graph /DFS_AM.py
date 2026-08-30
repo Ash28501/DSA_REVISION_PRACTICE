@@ -1,2 +1,2 @@
 def dfs_iterative():
-    pass
+    l = 0
